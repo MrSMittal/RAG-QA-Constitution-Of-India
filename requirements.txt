@@ -1,0 +1,17 @@
+dotenv
+langchain_groq
+groq
+streamlit
+langchain_core
+langchain
+langchain_openai
+langchain_community
+langchain_text_splitters
+PyPDF
+uvicorn
+fastapi
+langserve
+faiss-cpu
+langchain-classic
+sentence-transformers
+transformers
